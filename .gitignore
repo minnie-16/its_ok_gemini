@@ -1,0 +1,33 @@
+﻿# Environment variables
+.env
+env.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+
+# Virtual Environment
+myenv/
+venv/
+ENV/
+env/
+
+# Logs
+logs/
+*.log
+
+# Generated files
+generated_tasks/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
